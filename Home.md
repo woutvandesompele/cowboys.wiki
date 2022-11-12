@@ -7,4 +7,8 @@ The installation will be set up at De Kreun, an event hall in Kortrijk. The peri
 
 **Wilde Westen** has asked us to entertain and lighten the mood of the waiting queue with an installation.
 
+### **The client**
+some more info about the client
+
 ## **Our ideas!**
+explain our idea in rough lines (this will change over time as we hone down our execution)
