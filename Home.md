@@ -1,5 +1,5 @@
 # **Welcome to The Cowboys wiki!**
-**## Introduction to the project**
+## **Introduction to the project**
 For our **bachelor thesis** we are working, in collaboration with **Wilde Westen Kortrijk** to create visual entertainment.
-**### A little context**
+### **A little context**
 The installation will be set up at De Kreun, an event hall in Kortrijk. The period of deployment will be during _'Sinksenfeesten'_. **Wilde Westen** is holding a rooftop party called **DAK** (Dutch for roof). The biggest problem they have right now is the capacity of people who can enter the rooftop. 
