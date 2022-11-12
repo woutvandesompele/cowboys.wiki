@@ -1,1 +1,1 @@
-[ **Check out our Kanban!** ](https://github.com/users/woutvandesompele/projects/1)
+[ **Check out our Kanban** ](https://github.com/users/woutvandesompele/projects/1)
