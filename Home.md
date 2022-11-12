@@ -8,9 +8,9 @@ The installation will be set up at De Kreun, an event hall in Kortrijk. The peri
 **Wilde Westen** has asked us to entertain and lighten the mood of the waiting queue with an installation.
 
 ### **The client**
-"Wilde Westen is als regionale concert- en festivalorganisator toonaangevend op het gebied van geluidskunst, hedendaags, jazz, klassiek, pop, rock en gaat de kruisbestuiving aan met alles daartussenin. Het wordt gangmaker van een intense muziekbeleving in de Eurometropool Kortrijk-Lille-Tournai met een ruime uitstraling in Vlaanderen. Het ontwikkelt zijn werking in nauw overleg met regionale en Vlaamse actoren en engageert zich in Europese en grensoverschrijdende netwerken. Centraal in het programma staan festivals en concerten. De festivals zijn de kers op de taart binnen de werking en zorgen voor een brede uitstraling: regionaal, nationaal en zelfs internationaal."
+"As a regional concert and festival organizer, Wilde Westen is a leader in sound art, contemporary, jazz, classical, pop, rock and cross-pollinates with everything in between. It becomes the pacesetter of an intense music experience in the Kortrijk-Lille-Tournai Eurometropolis with a broad reach into Flanders. It develops its operation in close consultation with regional and Flemish actors and engages in European and cross-border networks. Central to its program are festivals and concerts. The festivals are the icing on the cake within the operation and provide a broad appeal: regional, national and even international."
 
-(Over. (n.d.). Wilde Westen. https://www.wildewesten.be/nl/info/over-wilde-westen)
+(Translated with www.DeepL.com/Translator from: Over. (n.d.). Wilde Westen. https://www.wildewesten.be/nl/info/over-wilde-westen)
 
 ## **Our concept (for now)!**
 A nostalgic new way of projection mapping through means of mirrors, motion and music. Immersing our target audience through audio and shadows.
